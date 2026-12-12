@@ -9,11 +9,11 @@ import { swarmAudio } from './audio';
 const PROJECT_CURSORS = [
   { name: 'vllm',       color: '#C4432B' }, // Accent Red
   { name: 'pytorch',    color: '#D9534F' },
-  { name: 'canonical',  color: '#388087' },
-  { name: 'jetpack',    color: '#2DA44E' }, // Diff Green
-  { name: 'cpeditor',   color: '#5E5B54' },
-  { name: 'vscode',     color: '#4682B4' },
-  { name: 'openclaw',   color: '#8A2BE2' },
+  { name: 'inductor',   color: '#388087' },
+  { name: 'triton',     color: '#2DA44E' }, // Diff Green
+  { name: 'tejas-db',   color: '#5E5B54' },
+  { name: 'cuda',       color: '#4682B4' },
+  { name: 'kv-cache',   color: '#8A2BE2' },
   { name: 'future-agi', color: '#B8860B' }
 ];
 
